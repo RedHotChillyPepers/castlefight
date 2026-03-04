@@ -1,0 +1,898 @@
+teamA_npcs:
+  armorer:
+    name: "Бронник - Уровень %level%"
+    type: VILLAGER
+    profession: armorer
+    levels:
+      1: # Кожаная броня (старт)
+        cost: 0
+        items:
+          helmet_1:
+            material: LEATHER_HELMET
+            cost: 0
+          chestplate_1:
+            material: LEATHER_CHESTPLATE
+            cost: 0
+          leggings_1:
+            material: LEATHER_LEGGINGS
+            cost: 0
+          boots_1:
+            material: LEATHER_BOOTS
+            cost: 0
+      2: # Железная броня (требует Шахтера уровня 2)
+        cost: 2000
+        items:
+          netherite_upgrade_smithing_template:
+            material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+            cost: 2000
+            ruby-cost: 10
+          # chestplate_2:
+          #   material: IRON_CHESTPLATE
+          #   cost: 900
+          # leggings_2:
+          #   material: IRON_LEGGINGS
+          #   cost: 700
+          # boots_2:
+          #   material: IRON_BOOTS
+          #   cost: 400
+      3: # Алмазная броня (требует Шахтера уровня 3)
+        cost: 5000
+        items:
+          # helmet_3:
+          #   material: DIAMOND_HELMET
+          #   cost: 4000
+          # chestplate_3:
+          #   material: DIAMOND_CHESTPLATE
+          #   cost: 6000
+          # leggings_3:
+          #   material: DIAMOND_LEGGINGS
+          #   cost: 5000
+          # boots_3:
+          #   material: DIAMOND_BOOTS
+          #   cost: 3000 Вождь, Тишина, Ось, Поток
+          flow_armor_trim_smithing_template:
+            material: FLOW_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          bolt_armor_trim_smithing_template:
+            material: BOLT_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          silence_armor_trim_smithing_template:
+            material: SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          host_armor_trim_smithing_template:
+            material: HOST_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          sentry_armor_trim_smithing_template:
+            material: SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          dune_armor_trim_smithing_template:
+            material: DUNE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          coast_armor_trim_smithing_template:
+            material: COAST_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          wild_armor_trim_smithing_template:
+            material: WILD_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          ward_armor_trim_smithing_template:
+            material: WARD_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          eye_armor_trim_smithing_template:
+            material: EYE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          vex_armor_trim_smithing_template:
+            material: VEX_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          tide_armor_trim_smithing_template:
+            material: TIDE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          snout_armor_trim_smithing_template:
+            material: SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          rib_armor_trim_smithing_template:
+            material: RIB_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          spire_armor_trim_smithing_template:
+            material: SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          wayfinder_armor_trim_smithing_template:
+            material: WAYFINDER_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          raiser_armor_trim_smithing_template:
+            material: RAISER_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          shaper_armor_trim_smithing_template:
+            material: SHAPER_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+      # 4: # Незеритовая броня (требует Шахтера уровня 4)
+      #   cost: 50000
+      #   items:
+      #     helmet_4:
+      #       material: NETHERITE_HELMET
+      #       cost: 15000
+      #     chestplate_4:
+      #       material: NETHERITE_CHESTPLATE
+      #       cost: 22000
+      #     leggings_4:
+      #       material: NETHERITE_LEGGINGS
+      #       cost: 18000
+      #     boots_4:
+      #       material: NETHERITE_BOOTS
+      #       cost: 10000
+  weaponsmith:
+    name: "Оружейник - Уровень %level%"
+    type: VILLAGER
+    profession: weaponsmith
+    levels:
+      1: # Каменное оружие (старт)
+        cost: 0
+        items:
+          # shield:
+          #   material: SHIELD
+          #   cost: 0
+          sword_1:
+            material: STONE_SWORD
+            cost: 0
+          axe_1:
+            material: STONE_AXE
+            cost: 0
+      # 2: # Железное оружие (требует Шахтера уровня 2)
+      #   cost: 1500
+      #   items:
+      #     sword_2:
+      #       material: IRON_SWORD
+      #       cost: 700
+      #     axe_2:
+      #       material: IRON_AXE
+      #       cost: 900
+      # 3: # Алмазное оружие (требует Шахтера уровня 3)
+      #   cost: 8000
+      #   items:
+      #     sword_3:
+      #       material: DIAMOND_SWORD
+      #       cost: 5000
+      #     axe_3:
+      #       material: DIAMOND_AXE
+      #       cost: 6000
+      # 4: # Незеритовое оружие (требует Шахтера уровня 4)
+      #   cost: 40000
+      #   items:
+      #     sword_4:
+      #       material: NETHERITE_SWORD
+      #       cost: 18000
+      #     axe_4:
+      #       material: NETHERITE_AXE
+      #       cost: 22000
+  miner:
+    name: "Шахтер - Уровень %level%"
+    type: VILLAGER
+    profession: toolsmith
+    levels:
+      1: # Уровень 1 (старт)
+        cost: 0
+        items:
+          pickaxe_1:
+            material: STONE_PICKAXE
+            cost: 0
+          shovel_1:
+            material: STONE_SHOVEL
+            cost: 0
+      2: # Уровень 2 (открывает железную эру)
+        cost: 500
+        # items:
+        #   pickaxe_2:
+        #     material: IRON_PICKAXE
+        #     cost: 300
+        #   shovel_2:
+        #     material: IRON_SHOVEL
+        #     cost: 200
+      3: # Уровень 3 (открывает алмазную эру)
+        cost: 5000
+        # items:
+        #   pickaxe_3:
+        #     material: DIAMOND_PICKAXE
+        #     cost: 3500
+        #   shovel_3:
+        #     material: DIAMOND_SHOVEL
+        #     cost: 2500
+      4: # Уровень 4 (открывает незеритовую эру)
+        cost: 25000
+        # items:
+        #   pickaxe_4:
+        #     material: NETHERITE_PICKAXE
+        #     cost: 20000
+        #   shovel_4:
+        #     material: NETHERITE_SHOVEL
+        #     cost: 15000
+  farmer:
+    name: "Фермер - Уровень %level%"
+    type: VILLAGER
+    profession: farmer
+    skin:
+      texture: ""
+      signature: ""
+    levels:
+      1:
+        cost: 0
+        items:
+          bread:
+            material: BREAD
+            cost: 5
+      2:
+        cost: 500
+        items:
+          porkchop:
+            material: COOKED_PORKCHOP
+            cost: 20
+          steak:
+            material: COOKED_BEEF
+            cost: 20
+      3:
+        cost: 1000
+        items:
+          carrot:
+            material: CARROT
+            cost: 50
+      4:
+        cost: 2000
+        items:
+          apple:
+            material: APPLE
+            cost: 100
+  fletcher:
+    name: "Лучник - Уровень %level%"
+    type: VILLAGER
+    profession: fletcher
+    skin:
+      texture: ""
+      signature: ""
+    levels:
+      1:
+        cost: 0
+        items:
+          bow:
+            material: BOW
+            cost: 1000
+          arrow:
+            material: ARROW
+            cost: 50
+      2:
+        cost: 2000
+        items:
+          weakness_arrow:
+            material: TIPPED_ARROW
+            potion_type: WEAKNESS
+            cost: 500
+            name: "Стрела слабости"
+          slowness_arrow:
+            material: TIPPED_ARROW
+            potion_type: SLOWNESS
+            cost: 500
+            name: "Стрела замедления"
+      3:
+        cost: 5000
+        items:
+          poison_arrow:
+            material: TIPPED_ARROW
+            potion_type: POISON
+            cost: 250
+            name: "Стрела отравления"
+          spectral_arrow:
+            material: SPECTRAL_ARROW
+            cost: 250
+  mystic:
+    name: "Мистик - Уровень %level%"
+    type: VILLAGER
+    profession: librarian
+    skin:
+      texture: ""
+      signature: ""
+    levels:
+      1:
+        cost: 0
+        items:
+          lapis:
+            material: LAPIS_LAZULI
+            cost: 1
+      2:
+        cost: 1000
+        items:
+          ender_pearl:
+            material: ENDER_PEARL
+            cost: 500
+      3:
+        cost: 2500
+        items:
+          xp_bottle:
+            material: EXPERIENCE_BOTTLE
+            cost: 50
+      4:
+        cost: 5000
+  engineer:
+    name: "Инженер - Уровень %level%"
+    type: VILLAGER
+    profession: fletcher
+    skin:
+      texture: "eyJ0aW1lc3RhbXAiOjE2Mjg4NTQ4ODkzNzksInByb2ZpbGVJZCI6IjExMTEiLCJwcm9maWxlTmFtZSI6IkVuZ2luZWVyIiwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY4OTI5ZTYzNzI3ZTk2YjJkNjMzZTM4NzFhM2Y1M2MyMzE5MzY4ODBiYjRjYjM5MGRjN2Y4MzhiNTE1MSJ9fX0="
+      signature: "signature_placeholder_needed_if_online_mode"
+    levels:
+      1:
+        cost: 0
+        items:
+          crossbow:
+            material: CROSSBOW
+            cost: 2000
+          oak_planks:
+            material: OAK_LOG
+            cost: 1
+      2:
+        cost: 500
+        items:
+          firework_star:
+            material: FIREWORK_STAR
+            cost: 250
+      3:
+        cost: 2500
+        items:
+          sand:
+            material: SAND
+            cost: 100
+      4:
+        cost: 5000
+        items:
+          cobweb:
+            material: COBWEB
+            cost: 500
+          flint:
+            material: FLINT
+            cost: 500
+  cleric:
+    name: "Алхимик - Уровень %level%"
+    type: VILLAGER
+    profession: cleric
+    skin:
+      texture: ""
+      signature: ""
+    levels:
+      1:
+        cost: 0
+        items:
+          nether_wart:
+            material: NETHER_WART
+            cost: 300
+          blaze_powder:
+            material: BLAZE_POWDER
+            cost: 250
+          glass_bottle:
+            material: GLASS_BOTTLE
+            cost: 100
+      2:
+        cost: 500
+        items:
+          spider_eye:
+            material: SPIDER_EYE
+            cost: 100
+          rabbit_foot:
+            material: RABBIT_FOOT
+            cost: 100
+      3:
+        cost: 1000
+        items:
+          magma_cream:
+            material: MAGMA_CREAM
+            cost: 250
+      4:
+        cost: 2500
+        items:
+          gunpowder:
+            material: GUNPOWDER
+            cost: 500
+  kingtrainer:
+   name: "Тренер"
+   type: VILLAGER
+   profession: librarian
+   levels:
+     1:
+       cost: 0
+       items:
+         health_upgrade:
+           material: ENCHANTED_BOOK
+           cost: 1000
+           ruby-cost: 5
+           name: "Книга укрепления короля (+20 HP)"
+         armor_upgrade:
+           material: ENCHANTED_BOOK
+           cost: 1500
+           ruby-cost: 10
+           name: "Книга улучшения брони короля (+1 ARM)"
+         leather_armor_set:
+           material: LEATHER_CHESTPLATE
+           cost: 5000
+           ruby-cost: 20
+           name: "Комплект кожаной брони короля"
+         chainmail_armor_set:
+           material: CHAINMAIL_CHESTPLATE
+           cost: 10000
+           ruby-cost: 30
+           name: "Комплект кольчужной брони короля"
+         iron_armor_set:
+           material: IRON_CHESTPLATE
+           cost: 20000
+           ruby-cost: 50
+           name: "Комплект железной брони короля"
+         diamond_armor_set:
+           material: DIAMOND_CHESTPLATE
+           cost: 40000
+           ruby-cost: 100
+           name: "Комплект алмазной брони короля"
+         netherite_armor_set:
+           material: NETHERITE_CHESTPLATE
+           cost: 80000
+           ruby-cost: 200
+           name: "Комплект незеритовой брони короля"
+teamB_npcs:
+  armorer:
+    name: "Бронник - Уровень %level%"
+    type: ZOMBIE_VILLAGER
+    profession: armorer
+    levels:
+      1: # Кожаная броня (старт)
+        cost: 0
+        items:
+          helmet_1:
+            material: LEATHER_HELMET
+            cost: 0
+          chestplate_1:
+            material: LEATHER_CHESTPLATE
+            cost: 0
+          leggings_1:
+            material: LEATHER_LEGGINGS
+            cost: 0
+          boots_1:
+            material: LEATHER_BOOTS
+            cost: 0
+      2: # Железная броня (требует Шахтера уровня 2)
+        cost: 2000
+        items:
+          netherite_upgrade_smithing_template:
+            material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+            cost: 2000
+            ruby-cost: 10
+          # chestplate_2:
+          #   material: IRON_CHESTPLATE
+          #   cost: 900
+          # leggings_2:
+          #   material: IRON_LEGGINGS
+          #   cost: 700
+          # boots_2:
+          #   material: IRON_BOOTS
+          #   cost: 400
+      3: # Алмазная броня (требует Шахтера уровня 3)
+        cost: 5000
+        items:
+          # helmet_3:
+          #   material: DIAMOND_HELMET
+          #   cost: 4000
+          # chestplate_3:
+          #   material: DIAMOND_CHESTPLATE
+          #   cost: 6000
+          # leggings_3:
+          #   material: DIAMOND_LEGGINGS
+          #   cost: 5000
+          # boots_3:
+          #   material: DIAMOND_BOOTS
+          #   cost: 3000
+          flow_armor_trim_smithing_template:
+            material: FLOW_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          bolt_armor_trim_smithing_template:
+            material: BOLT_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          silence_armor_trim_smithing_template:
+            material: SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          host_armor_trim_smithing_template:
+            material: HOST_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          sentry_armor_trim_smithing_template:
+            material: SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          dune_armor_trim_smithing_template:
+            material: DUNE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          coast_armor_trim_smithing_template:
+            material: COAST_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          wild_armor_trim_smithing_template:
+            material: WILD_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          ward_armor_trim_smithing_template:
+            material: WARD_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          eye_armor_trim_smithing_template:
+            material: EYE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          vex_armor_trim_smithing_template:
+            material: VEX_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          tide_armor_trim_smithing_template:
+            material: TIDE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          snout_armor_trim_smithing_template:
+            material: SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          rib_armor_trim_smithing_template:
+            material: RIB_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          spire_armor_trim_smithing_template:
+            material: SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          wayfinder_armor_trim_smithing_template:
+            material: WAYFINDER_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          raiser_armor_trim_smithing_template:
+            material: RAISER_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+          shaper_armor_trim_smithing_template:
+            material: SHAPER_ARMOR_TRIM_SMITHING_TEMPLATE
+            cost: 500
+      # 4: # Незеритовая броня (требует Шахтера уровня 4)
+      #   cost: 50000
+      #   items:
+      #     helmet_4:
+      #       material: NETHERITE_HELMET
+      #       cost: 15000
+      #     chestplate_4:
+      #       material: NETHERITE_CHESTPLATE
+      #       cost: 22000
+      #     leggings_4:
+      #       material: NETHERITE_LEGGINGS
+      #       cost: 18000
+      #     boots_4:
+      #       material: NETHERITE_BOOTS
+      #       cost: 10000
+  weaponsmith:
+    name: "Оружейник - Уровень %level%"
+    type: ZOMBIE_VILLAGER
+    profession: weaponsmith
+    levels:
+      1: # Каменное оружие (старт)
+        cost: 0
+        items:
+          # shield:
+          #   material: SHIELD
+          #   cost: 0
+          sword_1:
+            material: STONE_SWORD
+            cost: 0
+          axe_1:
+            material: STONE_AXE
+            cost: 0
+      # 2: # Железное оружие (требует Шахтера уровня 2)
+      #   cost: 1500
+      #   items:
+      #     sword_2:
+      #       material: IRON_SWORD
+      #       cost: 700
+      #     axe_2:
+      #       material: IRON_AXE
+      #       cost: 900
+      # 3: # Алмазное оружие (требует Шахтера уровня 3)
+      #   cost: 8000
+      #   items:
+      #     sword_3:
+      #       material: DIAMOND_SWORD
+      #       cost: 5000
+      #     axe_3:
+      #       material: DIAMOND_AXE
+      #       cost: 6000
+      # 4: # Незеритовое оружие (требует Шахтера уровня 4)
+      #   cost: 40000
+      #   items:
+      #     sword_4:
+      #       material: NETHERITE_SWORD
+      #       cost: 18000
+      #     axe_4:
+      #       material: NETHERITE_AXE
+      #       cost: 22000
+  miner:
+    name: "Шахтер - Уровень %level%"
+    type: ZOMBIE_VILLAGER
+    profession: toolsmith
+    levels:
+      1: # Уровень 1 (старт)
+        cost: 0
+        items:
+          pickaxe_1:
+            material: STONE_PICKAXE
+            cost: 0
+          shovel_1:
+            material: STONE_SHOVEL
+            cost: 0
+      2: # Уровень 2 (открывает железную эру)
+        cost: 500
+        # items:
+        #   pickaxe_2:
+        #     material: IRON_PICKAXE
+        #     cost: 300
+        #   shovel_2:
+        #     material: IRON_SHOVEL
+        #     cost: 200
+      3: # Уровень 3 (открывает алмазную эру)
+        cost: 5000
+        # items:
+        #   pickaxe_3:
+        #     material: DIAMOND_PICKAXE
+        #     cost: 3500
+        #   shovel_3:
+        #     material: DIAMOND_SHOVEL
+        #     cost: 2500
+      4: # Уровень 4 (открывает незеритовую эру)
+        cost: 25000
+        # items:
+        #   pickaxe_4:
+        #     material: NETHERITE_PICKAXE
+        #     cost: 20000
+        #   shovel_4:
+        #     material: NETHERITE_SHOVEL
+        #     cost: 15000
+  farmer:
+    name: "Фермер - Уровень %level%"
+    type: ZOMBIE_VILLAGER
+    profession: farmer
+    skin:
+      texture: ""
+      signature: ""
+    levels:
+      1:
+        cost: 0
+        items:
+          bread:
+            material: BREAD
+            cost: 5
+      2:
+        cost: 500
+        items:
+          porkchop:
+            material: COOKED_PORKCHOP
+            cost: 20
+          steak:
+            material: COOKED_BEEF
+            cost: 20
+      3:
+        cost: 1000
+        items:
+          carrot:
+            material: CARROT
+            cost: 50
+      4:
+        cost: 2000
+        items:
+          apple:
+            material: APPLE
+            cost: 100
+  fletcher:
+    name: "Лучник - Уровень %level%"
+    type: ZOMBIE_VILLAGER
+    profession: fletcher
+    skin:
+      texture: ""
+      signature: ""
+    levels:
+      1:
+        cost: 0
+        items:
+          bow:
+            material: BOW
+            cost: 1000
+          arrow:
+            material: ARROW
+            cost: 50
+      2:
+        cost: 2000
+        items:
+          weakness_arrow:
+            material: TIPPED_ARROW
+            potion_type: WEAKNESS
+            cost: 500
+            name: "Стрела слабости"
+          slowness_arrow:
+            material: TIPPED_ARROW
+            potion_type: SLOWNESS
+            cost: 500
+            name: "Стрела замедления"
+      3:
+        cost: 5000
+        items:
+          poison_arrow:
+            material: TIPPED_ARROW
+            potion_type: POISON
+            cost: 250
+            name: "Стрела отравления"
+          spectral_arrow:
+            material: SPECTRAL_ARROW
+            cost: 250
+  mystic:
+    name: "Мистик - Уровень %level%"
+    type: ZOMBIE_VILLAGER
+    profession: librarian
+    skin:
+      texture: ""
+      signature: ""
+    levels:
+      1:
+        cost: 0
+        items:
+          lapis:
+            material: LAPIS_LAZULI
+            cost: 1
+      2:
+        cost: 1000
+        items:
+          ender_pearl:
+            material: ENDER_PEARL
+            cost: 500
+      3:
+        cost: 2500
+        items:
+          xp_bottle:
+            material: EXPERIENCE_BOTTLE
+            cost: 50
+      4:
+        cost: 5000
+  engineer:
+    name: "Инженер - Уровень %level%"
+    type: ZOMBIE_VILLAGER
+    profession: fletcher
+    skin:
+      texture: "eyJ0aW1lc3RhbXAiOjE2Mjg4NTQ4ODkzNzksInByb2ZpbGVJZCI6IjExMTEiLCJwcm9maWxlTmFtZSI6IkVuZ2luZWVyIiwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY4OTI5ZTYzNzI3ZTk2YjJkNjMzZTM4NzFhM2Y1M2MyMzE5MzY4ODBiYjRjYjM5MGRjN2Y4MzhiNTE1MSJ9fX0="
+      signature: "signature_placeholder_needed_if_online_mode"
+    levels:
+      1:
+        cost: 0
+        items:
+          crossbow:
+            material: CROSSBOW
+            cost: 2000
+          oak_planks:
+            material: OAK_LOG
+            cost: 1
+      2:
+        cost: 500
+        items:
+          firework_star:
+            material: FIREWORK_STAR
+            cost: 250
+      3:
+        cost: 2500
+        items:
+          sand:
+            material: SAND
+            cost: 100
+      4:
+        cost: 5000
+        items:
+          cobweb:
+            material: COBWEB
+            cost: 500
+          flint:
+            material: FLINT
+            cost: 500
+  cleric:
+    name: "Алхимик - Уровень %level%"
+    type: ZOMBIE_VILLAGER
+    profession: cleric
+    skin:
+      texture: ""
+      signature: ""
+    levels:
+      1:
+        cost: 0
+        items:
+          nether_wart:
+            material: NETHER_WART
+            cost: 300
+          blaze_powder:
+            material: BLAZE_POWDER
+            cost: 250
+          glass_bottle:
+            material: GLASS_BOTTLE
+            cost: 100
+      2:
+        cost: 500
+        items:
+          spider_eye:
+            material: SPIDER_EYE
+            cost: 100
+          rabbit_foot:
+            material: RABBIT_FOOT
+            cost: 100
+      3:
+        cost: 1000
+        items:
+          magma_cream:
+            material: MAGMA_CREAM
+            cost: 250
+      4:
+        cost: 2500
+        items:
+          gunpowder:
+            material: GUNPOWDER
+            cost: 500
+  kingtrainer:
+   name: "Тренер"
+   type: ZOMBIE_VILLAGER
+   profession: librarian
+   levels:
+     1:
+       cost: 0
+       items:
+         health_upgrade:
+           material: ENCHANTED_BOOK
+           cost: 1000
+           ruby-cost: 5
+           name: "Книга укрепления корля (+20 HP)"
+         armor_upgrade:
+           material: ENCHANTED_BOOK
+           cost: 1500
+           ruby-cost: 10
+           name: "Книга улучшения брони короля (+1 ARM)"
+         leather_armor_set:
+           material: LEATHER_CHESTPLATE
+           cost: 5000
+           ruby-cost: 20
+           name: "Комплект кожаной брони короля"
+         chainmail_armor_set:
+           material: CHAINMAIL_CHESTPLATE
+           cost: 10000
+           ruby-cost: 30
+           name: "Комплект кольчужной брони короля"
+         iron_armor_set:
+           material: IRON_CHESTPLATE
+           cost: 20000
+           ruby-cost: 50
+           name: "Комплект железной брони короля"
+         diamond_armor_set:
+           material: DIAMOND_CHESTPLATE
+           cost: 40000
+           ruby-cost: 100
+           name: "Комплект алмазной брони короля"
+         netherite_armor_set:
+           material: NETHERITE_CHESTPLATE
+           cost: 80000
+           ruby-cost: 200
+           name: "Комплект незеритовой брони короля"
+kings:
+  teamA:
+    type: VILLAGER
+    profession: nitwit
+    health: 100
+    armor: 10
+  teamB:
+    type: ZOMBIE_VILLAGER
+    profession: nitwit
+    health: 100
+    armor: 10
+
+defensive_tower:
+  name: "Оборонная Башня"
+  type: IRON_GOLEM
+  health: 250
+  armor: 20
+  damage_radius: 70
+  damage_interval: 2
+  damage_per_hit: 8
+  teamA:
+    type: IRON_GOLEM
+    health: 250
+    armor: 20
+    damage_radius: 70
+    damage_interval: 2
+    damage_per_hit: 8
+  teamB:
+    type: IRON_GOLEM
+    health: 250
+    armor: 20
+    damage_radius: 70
+    damage_interval: 2
+    damage_per_hit: 8

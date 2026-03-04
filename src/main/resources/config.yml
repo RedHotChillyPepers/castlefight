@@ -1,0 +1,252 @@
+lobby: world 32 102 34 -180 0
+connectionName: games
+playerChoiceTableName: mpl_side_choice
+leaderboardTableName: mpl_stats
+humans-base-schematic-filename: humansbase.schem
+monsters-base-schematic-filename: monstersbase.schem
+skins:
+  zombie:
+    # texture: 'ewogICJ0aW1lc3RhbXAiIDogMTcwMjMxODM1NDUwNiwKICAicHJvZmlsZUlkIiA6ICJmMjQ3MWFiOThkNTE0N2M3OTQ0MTFlOGFiZGNiODRlMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZWxhdGl2ZUNvdzgxMDkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmUzODI1YjlmZmFmMGI4MGFkYzRhODgwYTk2YTFjYWY2MDAzNGIyNjMzYWU0NDk5MGIyZmJkYTFmYTk1NzY1YyIKICAgIH0KICB9Cn0='
+    # signature: 'deG5wOhfwvTQrGfRUmX9ht0pE04QDWHyMMEiPIcthfwP25gKAWj05feIAFWA9kbYZbqkM/E7tpYKjM+aPyd2YMSqTbLh2kFj+Nq1XXG1XznZB+4It67/Lje1lbE77oouwY+ov/69cxcs9qwQmyESKeisNl/GjT9PiMJVLak3aC+ShgOmkUuca9YkIMBMi8RtxVZ0L2ygs+/W2g/Y5fviRaZHZG/BpqaPE7SJrSWCzaL8TkioJ7sJi2DxjF7f0gNKLAoHStXzt7ciGPNIkF3Pvg2mTixF75hxDhy84U+YdB/9bGBgoVtqCktQOwqyE4SAReE72UWlI+YTryQ1l4elCwxQytP98f97GbnjXZjcaZfgapx7V34Lq/dlV6EfRCEgYb8mYb50byHxYXyLZKi+FdjrzGxB2B9EnM05nhuIf/IcuznU8hXsUGh9cpokZWqItIvCaBDP0TIudhdklauGzqOC4rLE1MXjOY0EuvJ1QnmVxEhtb4o4Fdbi7BSlgIkfbiHejLi0OJG6kUzq5ez5uFYX4YoZVQId9LVvZ77+u/VAerntNrTDtpErIKf5xJLXzv1x6xuBYlAh+S7ySVgLyhKQK59bamYL9uRE8vqDsEMk3FQiY31usEukjOYp7ASLstVyACNU58VsiW48k+mqxhHQsIsK3DLxioCF6TwWTGU='
+    texture: ewogICJ0aW1lc3RhbXAiIDogMTY0OTE5ODU0NzI0MiwKICAicHJvZmlsZUlkIiA6ICJjNTZlMjI0MmNiZWY0MWE2ODdlMzI2MGRjMGNmOTM2MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJMSlI3MzEwMCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84OTRlZGQ3N2NhZmQyY2I4Mjg2ZDgwZmQ5ODdiOTRkZTA2ZjgwNDY3NmJjMjdkZDI5ZWYwNWNkOWQxMDQzYjVhIgogICAgfQogIH0KfQ==
+    signature: mMX1AEpAduOrgPGeUUZWMd9BONummUyt33Vbm17Rw7l9KZjJl+sr1lBUShMUK688nCHFzUXv+8CxXxcCcn3U+Xv+cQ+WZgeAl8kfk5aQPJ6yNcGDGyZj8rmwLsvG4vJzr+BYKNYXuaIXkB3lApchLiH4xtRAaW63124v4glmlaoutYaHthvt1CsOzSdAEl25GG/dC0oAH1+wYOrG8Kln6T19qFbQe7Ox5G04SN9EzFlCzZJMHyznjse7w+kCj51OXyNHZlOw31nM/cc0/RcOGhT1kovv2wgezUdNGEChe191pMAgpXX5Rv3WV+Fj64PZsz2WQfZlKX7nV/KRxgboMJz8dvkPKliV0QUelrzDHvJ2HO8z721Cmhd1v3danXoT/FEr7AOaGsEbxQoBMJEJchPrZ6A28cGoFJWUn8nnxs+wv0KUvN37hbrmqEpQfdmJ7jfhXb/CgSVG92fbYRi/Y8QiMVPsefJtoFFIrqHfHu0EhSqm+b/HYcATcEFqBblRgJbkKeBAjV4MQWFFjge4odmw+ySGtBmfRFe50Wtu8c1/v7pRrQ8VOanmOujKAF8azETFsEzuw8nCi0pqgFtDLn8hlcSs3IkvLRjZBFQ96PeM9eYtyy86+68VNK30BIrP2ZSi+f5ymi3cAGiiJkIHvJyVyi5DLdjRDqYFPAC9rEE=
+  skeleton:
+    texture: ewogICJ0aW1lc3RhbXAiIDogMTc0NzkwMjIzODQ1OSwKICAicHJvZmlsZUlkIiA6ICJmYzFhOTdlNTgxM2Y0NDI2YTNmZTI4ZjJiNDc1ZjA4ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJnZXRPbmxpbmVQbGF5ZXJzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhhOGY0OTQ3YzliY2QxZWEzNDQ3ZTM1NjYzZjM3ODk1YzM5MTc1MDBhNDg2MWFiNDQwZDllOWY1NDUyNzMzOTgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+    signature: q6TMxVPQ/uNkfUb/259fdAwbxUK5iEsxnDBKPp7JV5zmumySvg13k0LRka6l0bUY5CAm38ND5zzgxazXKsLsoDku/tx3ivHJ+AnGtAWtz0rT4nb0oRUvQO3bRT+ZgPzwXUu4o7PXAunyAAaNlMGpTc4jVIp+A+OPTaykvE38XbDxKu8yDpIch6rSQK6JeBolo/IQYfYGKj/nISOjrLlKPY2AiVcqTifOiRdfvTYtmzkOxYd8J0ccpOTTjg8ub61GPpTnPgqSFN/iJibwVeR3yaWndWK4OTmGCPLSs8PwhLMaUKL3FwYMvlWmPPckUj1xvczAyMsbAWxPB6rBzenk99ngvTwMmAr9TcCZoim139UFtbKN12qd9i0w+SiN6O3ikg8ihPHzyuZuDlyRJKuWiWMseHTIuNU5jdqZIbZEOnWfE9r3DkqoawC90l3w9XaA/1r1YGw4/HusLbxFd14BzNN+U9eYmIBl6C4s7krM6QsOrrnou7suBGehWA0yr5vPPD7QFFr1eIipKvE/xg5C73biEIsDqI2UCN690737tFCxqhifB+5J7JR9HcowU7DxeMEuHQYFamdEsabuIziYB8F1fgaSYfFa8Nzh3G43W/7+q4ghKhw0ihrOCdhxy+ju3POL1eX7q4lKA0X0TUvc44Wh8k1anWieEdIrItnGWH0=
+mob-effects:
+- NIGHT_VISION
+# настройки АВТОМАТИЧЕСКОЙ ИГРЫ (в режиме game)
+game:
+  pearl-cooldown: 15 # время в секундах на кулдаун эндер-перла
+  human-hp-boost: 40 # это 15 сердечек
+  disable-human-hp-boost-time: 1800 # сколько секунд длится буст хп от начала игры
+  human-glowing-forever-at-time: -1 # С какой секунды включить перманентную подсветку выживших
+  human-glowing-from-height: -100 # С какой высоты включить подсветку выживших
+  king-bossbar-radius: 50 # Радиус отображения боссбара короля
+  
+  zombies-per-players: 3 # 1 зомби на это количество игроков
+  zombies-do-not-starve: false # у зомби не тратится голод
+  zombies-respawn-near-human: false
+  zombies-receive-arrow-every: 60 # Зомби получают стрелу раз в это кол-во секунд
+  enderman-receive-pearl-every: 60 # Зомби получают стрелу раз в это кол-во секунд
+  creeper-explosion-power: 2.5 # Сила взрыва крипера
+  creeper-explosion-cooldown: 120 # Кулдаун в секундах на использование способности взрыв
+  creeper-explosion-timer: 3 # Время в секундах после которого взрывается крипер после использования способности
+  creeper-ability-initial-delay: 60 # Спустя сколько секунд от начала игры игрок может использовать способность
+  
+  # #########################################################
+  # +----------------------------------------------------+ #
+  # |                      Усиления Монстров             | #
+  # +----------------------------------------------------+ #
+  # #########################################################
+
+    # Включить восстановление надетой брони при возрождении зомби после смерти
+  # Функция не привязана ко времени и доступна на протяжении всей игры
+  zombies-regenerate-armor: false
+  
+  # На какой минуте проверять и выдавать зомби предметы, для отключения функции оставьте поле пустым
+  zombies-receive-extra-items-time: -1
+  
+  # С какой минуты выдавать Силу 1 для скелетов
+  skeletons-receive-power-1-time: -1
+  
+  # Процент зомби для активации выдачи предметов при респавне
+  zombies-receive-extra-items-when-percent-less-than: -1
+  #    - WOODEN_SWORD
+  #    - WOODEN_PICKAXE
+  #    - WOODEN_AXE
+
+    # #########################################################
+  # +----------------------------------------------------+ #
+  # |                      Настройки Мира                | #
+  # +----------------------------------------------------+ #
+  # #########################################################
+
+    # Разрешить игрокам с креативом взаимодействие с блоками
+  allow-creative-interact-with-blocks: true
+  
+  # Время обморожения(сколько игрок простоял в рыхлом снегу) в секундах
+  # Если игрок вышел за рамки бордера, на игрока накладывается обморожение
+  # Если указать больше 6 секунд, то на игрока так же будет накладываться
+  # заморозка(сердечки ХП становятся синими)
+  # По сути, мы нашли только такой способ сделать изменения на экране игрока
+  # Чтобы игрок видел визуально что он находится возле/за пределами бордера
+  border-warning-freeze-time: 3
+  
+  # радиус бордера вначале игры
+  world-radius: 500
+  
+  # на какой минуте бордер начнет сужаться
+  border-at: 100
+  
+  # сколько минут бордер сужается
+  border-shrinking-time: 100
+  
+  # радиус бордера после сужения
+  final-border-size: 300
+  
+  # С какой минуты начинать опускать бордер сверху
+  border-top-at: 100
+  
+  # сколько минут бордер сужается
+  border-top-shrinking-time: 100
+  
+  # С какой высоты начинается бордер сверху
+  border-top-start-y: 320
+  
+  # До какой высоты опускается бордер сверху
+  border-top-end-y: 150
+  
+  # Отступ снизу от позиции бордера сверху, с которого игроку выдается предупреждение о приближении бордера
+  # Учитывается только когда бордер движется
+  border-top-padding: 3
+  
+  # Отступ сверху от позиции бордера сверху, с которого начинать наносить урон игроку
+  # Учитывается только когда бордер движется
+  border-top-damage-margin: 3
+  
+  # Количество урона за каждый блок между бордером и игроком, которой наносится игроку
+  # Когда бордер движется
+  shrinking-border-top-damage-per-block: 1
+  
+  # Количество урона за каждый блок между бордером и игроком, которой наносится игроку
+  # Когда бордер не двигается
+  shrinked-border-top-damage-per-block: 2
+  
+  # С какой минуты начинать поднимать бордер снизу
+  border-bottom-at: 100
+  
+  # сколько минут бордер сверху поднимается
+  border-bottom-shrinking-time: 100
+  
+  # С какой высоты начинается бордер снизу
+  border-bottom-start-y: -64
+  
+  # До какой высоты поднимается бордер снизу
+  border-bottom-end-y: 55
+  
+  # за сколько блоков до игрока выводить партиклы бордера
+  border-bottom-warning-blocks-show-particles: 10
+  
+  # Отступ сверху от позиции бордера снизу, с которого игроку выдается предупреждение о приближении бордера
+  # Учитывается только когда бордер движется
+  border-bottom-padding: 3
+  
+  # Отступ снизу от позиции бордера снизу, с которого начинать наносить урон игроку
+  # Учитывается только когда бордер движется
+  border-bottom-damage-margin: 3
+  
+  # Количество урона за каждый блок между бордером и игроком, которой наносится игроку
+  # Когда бордер движется
+  shrinking-border-bottom-damage-per-block: 1
+  
+  # Количество урона за каждый блок между бордером и игроком, которой наносится игроку
+  # Когда бордер не двигается
+  shrinked-border-bottom-damage-per-block: 2
+  
+  # Доступен ли сон в игре
+  allowed-to-sleep: false
+  
+  lobby-server: lobby
+  players-needed: 6 # 0 = только ручной запуск
+  players-needed-for-manual-start: 6 # Количество игроков для запуска ручного запуска игры для ВИП игроков
+  game-time: 60 # время игры в минутах
+  start-timer-time: 30 # Время таймера начала игры в секундах
+  join-as-spectator-after-time: 900 # Время в секундах после которого игроки заходят как спектатор
+# Действия:
+#  ZOMBIES_GIVE_HUNGER_ON_HIT - зомби дают голод, ударив рукой
+#  ZOMBIES_HAVE_NO_MINING_FATIGURE - зомби перестают получать эффект усталости
+#  HIDE_MOBS_NAMES - отключение видимости ников зомби для игроков
+#  GOLEMS_ATTACK_MOBS - големы атакуют зомби
+#  COOKED_FOOD_FROM_MOBS - Еда с мобов выпадает сразу приготовленная
+#
+# Типы триггеров (type):
+#  CraftTrigger - активируется при крафте чего-то
+#    нужно указать "items" - список предметов (через пробел, если предметов несколько)
+#  NoTrigger - не реагирует ни на что, сработает только по времени
+#    "force-activate-at" - на какой секунде будет активирован
+#    Может быть указан у любого триггера, сработает то, что произойдет раньше: сам триггер или наступит время.
+#
+#    COOKED_FOOD_FROM_ANIMALS:
+#      type: NoTrigger
+#      force-activate-at: 0
+#    MOBS_HAVE_NO_MINING_FATIGURE:
+#      type: NoTrigger
+#      force-activate-at: 900
+#    MOBS_GIVE_HUNGER_ON_HIT:
+#      type: CraftTrigger
+#      items: IRON_AXE IRON_SWORD
+#      force-activate-at: 600
+#    GOLEMS_ATTACK_MOBS:
+#      type: NoTrigger
+#      force-activate-at: 400
+#    HIDE_MOBS_NAMES:
+#      type: NoTrigger
+#      force-activate-at: 500
+#    MOBS_IMMUNE_TO_TARGETING:
+#      type: NoTrigger
+#      force-activate-at: 10
+#    WOLVES_ATTACK_MOBS:
+#      type: NoTrigger
+#      force-activate-at: 340
+#    MOBS_PROJECTILES_GIVE_POISON:
+#      type: NoTrigger
+#      force-activate-at: 660
+
+block-crafts-only-for-human: false
+blocked-crafts:
+- CHAINMAIL_CHESTPLATE
+- CHAINMAIL_HELMET
+- CHAINMAIL_LEGGINGS
+- CHAINMAIL_BOOTS
+
+# #########################################################
+# +----------------------------------------------------+ #
+# |                      Настройки скорборда           | #
+# +----------------------------------------------------+ #
+# #########################################################
+
+scoreboards:
+  lobby:
+  - ''
+  - '&f %state%'
+  - '&f Игроков: %players%'
+  - ''
+  - '   &3&laxe-craft.fun  '
+  ingame:
+  - ''
+  - '&9 %teamA_king_name%: %teamA_king_hp%'
+  - '&c %teamB_king_name%: %teamB_king_hp%'
+  - ''
+  - ' %capture_points_timer%'
+  - ''
+  - '&a %emeralds%'
+  - '&a %ruby%'
+  - ''
+  - '&f %state%'
+  - ''
+  - '   &3&laxe-craft.fun  '
+
+# #########################################################
+# +----------------------------------------------------+ #
+# |                    Статистика                      | #
+# +----------------------------------------------------+ #
+# #########################################################
+
+top:
+  players_killed:
+    title: '&e🗡&f за &cМонстров'
+    pos: world 41.3448548035694 105.74779991327725 30.320369172187497 62.931152 0.4847641
+    direction: 0.0
+  zombies_killed:
+    title: '&e🗡&f за Людей'
+    pos: world 27.65355414960945 105.53292827534491 34.375272081492604 -89.0177 0.8189806
+    direction: 0.0
+  wins_as_zombie:
+    title: '&e🏆&f за &cМонстров'
+    pos: world 37.167011733994244 105.74779991327725 26.96060914545591 14.949707 1.2256603
+    direction: 0.0
+  wins_as_player:
+    title: '&e🏆&f за Людей'
+    pos: world 29.05000001192093 105.53292827534491 37.914005813938225 -89.0177 0.8189806
+    direction: 0.0

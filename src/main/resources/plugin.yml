@@ -1,0 +1,36 @@
+name: MPLCastleFight
+version: '1.0'
+main: com.frost007.mplcastlefight.MPLCastleFight
+api-version: '1.21'
+prefix: MCF
+authors: [ Fr0st007_ ]
+description: Битва Замков
+website: https://2-life.ru
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    SkinsRestorer:
+      load: BEFORE
+      required: true
+      join-classpath: true
+#    GameQueueConnector:
+#      load: BEFORE
+#      required: true
+#      join-classpath: true
+#    MySQLAPI:
+#        load: BEFORE
+#        required: true
+#        join-classpath: true
+#    mplaccess:
+#      load: BEFORE
+#      required: true
+#      join-classpath: true
+commands:
+  cf:
+    description: Main command for MPLCastleFight
+    usage: /<command>
+    permission: cf.admin
+    permission-message: "У вас нет прав на использование этой команды"

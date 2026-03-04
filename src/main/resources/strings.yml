@@ -1,0 +1,23 @@
+feature:
+  MOBS_GIVE_HUNGER_ON_HIT: "&cУдары зомби накладывают голод на людей!"
+  MOBS_HAVE_NO_MINING_FATIGURE: "&cМонстры больше не получают эффект усталости!"
+  HIDE_MOBS_NAMES: "&cМонстры не показывают свои ники!"
+  GOLEMS_ATTACK_MOBS: "&cЖелезные големы атакуют монстров!"
+  COOKED_FOOD_FROM_ANIMALS: "&fЕда с животных выпадает сразу приготовленная!"
+  MOBS_IMMUNE_TO_TARGETING: "&cВраждебные мобы не атакуют монстров!"
+  MOBS_PROJECTILES_GIVE_POISON: "&cСкелеты могут наложить отравление стрелой!"
+  WOLVES_ATTACK_MOBS: "&cВолки атакуют скелетов!"
+
+general:
+  border-started-shrinking: '&c\n Граница мира начала сужаться к центру!\n '
+  game-started-info: 'Если хотя бы один человек продержится живым %game-time% минут,
+    то победят Люди!\nНо если не останется ни одного человека - победят &cМонстры&f!'
+  scoreboard-title: '&cБитва &9Замков'
+  compass-disabled-message: '< Компас отключён >'
+  compass-players-not-found-message: '< Игроков не найдено >'
+  #      < %режим% | Найден игрок | Y: %player_y% | m: %distance% >
+  #      < Авто | Найден игрок | Y: 70 | m: 100 >
+  #      < Ручной | Найден игрок | Y: 70 | m: 100 >
+  compass-founded-target-message: '< %compass_mode% | Найден игрок | Y: %player_y% | m: %distance% >'
+  compass-auto-mode-title: 'Авто'
+  compass-manual-mode-title: 'Ручной'

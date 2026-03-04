@@ -1,0 +1,11 @@
+# Database Configuration for MPLCastleFight Plugin
+database:
+  host: localhost
+  port: 3306
+  name: castle_fight
+  username: axecraft
+  password: Qwe31031995-
+  pool-size: 10
+  connection-timeout: 30000
+  idle-timeout: 600000
+  max-lifetime: 1800000

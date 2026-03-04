@@ -1,0 +1,101 @@
+mines:
+  teamA:
+    refill-interval: 360 # секунды (6 минут)
+    price-multiplier: 1.0
+    # Уровни шахты привязаны к уровню Шахтера (miner)
+    refill-patterns:
+      1: # Уровень Шахтера = 1
+        STONE: 80
+        COPPER_ORE: 20
+      2: # Уровень Шахтера = 2
+        STONE: 40
+        COPPER_ORE: 20
+        COAL_ORE: 20
+        IRON_ORE: 20
+      3: # Уровень Шахтера = 3
+        STONE: 20
+        IRON_ORE: 30
+        COAL_ORE: 20
+        GOLD_ORE: 10
+        DIAMOND_ORE: 20
+      4: # Уровень Шахтера = 4
+        COAL_ORE: 20
+        IRON_ORE: 20
+        GOLD_ORE: 20
+        DIAMOND_ORE: 30
+        ANCIENT_DEBRIS: 10
+    buy-prices:
+      # Базовые ресурсы
+      COBBLESTONE: 1
+      STONE: 2
+      COAL_ORE: 5
+      COAL: 3
+      COPPER_ORE: 4
+      RAW_COPPER: 2
+      COPPER_INGOT: 3
+      IRON_ORE: 8
+      RAW_IRON: 4
+      IRON_INGOT: 6
+      IRON_BLOCK: 54
+      GOLD_ORE: 10
+      RAW_GOLD: 5
+      GOLD_INGOT: 7
+      GOLD_BLOCK: 63
+      # Редкие ресурсы
+      DIAMOND_ORE: 15
+      DIAMOND: 8
+      DIAMOND_BLOCK: 72
+      ANCIENT_DEBRIS: 25
+      NETHERITE_SCRAP: 10
+      NETHERITE_INGOT: 30
+      NETHERITE_BLOCK: 270
+  teamB:
+    refill-interval: 360 # секунды (6 минут)
+    price-multiplier: 1.0
+    # Уровни шахты привязаны к уровню Шахтера (miner)
+    refill-patterns:
+      1: # Уровень Шахтера = 1
+        STONE: 80
+        COPPER_ORE: 20
+      2: # Уровень Шахтера = 2
+        STONE: 40
+        COPPER_ORE: 20
+        COAL_ORE: 20
+        IRON_ORE: 20
+      3: # Уровень Шахтера = 3
+        STONE: 20
+        IRON_ORE: 30
+        COAL_ORE: 20
+        GOLD_ORE: 10
+        DIAMOND_ORE: 20
+      4: # Уровень Шахтера = 4
+        COAL_ORE: 20
+        IRON_ORE: 20
+        GOLD_ORE: 20
+        DIAMOND_ORE: 30
+        ANCIENT_DEBRIS: 10
+    buy-prices:
+      # Базовые ресурсы
+      COBBLESTONE: 1
+      STONE: 2
+      COAL_ORE: 5
+      COAL: 3
+      COPPER_ORE: 4
+      RAW_COPPER: 2
+      COPPER_INGOT: 3
+      IRON_ORE: 8
+      RAW_IRON: 4
+      IRON_INGOT: 6
+      IRON_BLOCK: 54
+      GOLD_ORE: 10
+      RAW_GOLD: 5
+      GOLD_INGOT: 7
+      GOLD_BLOCK: 63
+      # Редкие ресурсы
+      DIAMOND_ORE: 15
+      DIAMOND: 8
+      DIAMOND_BLOCK: 72
+      ANCIENT_DEBRIS: 25
+      NETHERITE_SCRAP: 10
+      NETHERITE_INGOT: 30
+      NETHERITE_BLOCK: 270
